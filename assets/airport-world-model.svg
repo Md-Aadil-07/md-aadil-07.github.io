@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="airport-title airport-desc">
+  <title id="airport-title">Illustrative airport world model</title>
+  <desc id="airport-desc">An original top-down airport schematic with a runway, taxiways and three stands. An icy-blue aircraft route leads toward Gate A. Gate B is marked in soft coral to illustrate a stand delay. This is a conceptual illustration, not a real airport or live operational data.</desc>
+  <defs>
+    <pattern id="airport-grid" width="64" height="64" patternUnits="userSpaceOnUse">
+      <path d="M64 0H0V64" fill="none" stroke="#9bb0c5" stroke-width="0.6" opacity="0.12"/>
+    </pattern>
+    <radialGradient id="airport-grid-fade">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="airport-grid-mask">
+      <rect width="1200" height="820" fill="url(#airport-grid-fade)"/>
+    </mask>
+    <linearGradient id="airport-route-band" x1="250" y1="250" x2="610" y2="580" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9acbff" stop-opacity="0.02"/>
+      <stop offset="0.5" stop-color="#9acbff" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#9acbff" stop-opacity="0.04"/>
+    </linearGradient>
+    <g id="airport-aircraft">
+      <path d="M34 0 8-5-8-29-15-30-10-6-31-4-39-13-44-13-40 0-44 13-39 13-31 4-10 6-15 30-8 29 8 5Z" fill="currentColor"/>
+    </g>
+  </defs>
+
+  <rect width="1200" height="820" fill="#07090c"/>
+  <rect width="1200" height="820" fill="url(#airport-grid)" mask="url(#airport-grid-mask)"/>
+
+  <g fill="none" stroke="#8191a2" stroke-width="1" opacity="0.22">
+    <path d="M72 154V126H100M1100 126H1128V154M72 666V694H100M1100 748H1128V720"/>
+    <path d="M72 126H1128" stroke-dasharray="2 10"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="84" font-size="18" letter-spacing="3.6" fill="#d0d8e1">AIRPORT WORLD MODEL</text>
+    <path d="M72 101H122" stroke="#9acbff" stroke-width="2"/>
+  </g>
+
+  <!-- Airport geometry: an abstract layout without a geographic identity. -->
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M350 277 416 357Q435 386 472 386H1080" stroke="#66727e" stroke-width="57"/>
+    <path d="M350 277 416 357Q435 386 472 386H1080" stroke="#0b1016" stroke-width="55"/>
+    <path d="M806 277 871 357Q891 386 920 386" stroke="#53606e" stroke-width="57"/>
+    <path d="M806 277 871 357Q891 386 920 386" stroke="#0b1016" stroke-width="55"/>
+    <path d="M350 277 416 357Q435 386 472 386H1080M806 277 871 357Q891 386 920 386" stroke="#bdc8d5" stroke-width="1" stroke-dasharray="9 13" opacity="0.4"/>
+  </g>
+
+  <rect x="100" y="205" width="1000" height="96" rx="2" fill="#0e141b" stroke="#a8b4c1" stroke-width="1.3"/>
+  <path d="M112 216H1088M112 290H1088" stroke="#b7c3d1" stroke-width="0.7" opacity="0.45"/>
+  <path d="M185 253H1018" stroke="#e2eaf3" stroke-width="2" stroke-dasharray="27 22" opacity="0.52"/>
+  <g stroke="#dce5ef" stroke-width="5" opacity="0.6">
+    <path d="M126 221H161M126 232H161M126 274H161M126 285H161"/>
+    <path d="M1038 221H1073M1038 232H1073M1038 274H1073M1038 285H1073"/>
+  </g>
+  <g stroke="#ced9e6" opacity="0.35">
+    <path d="M440 224H469M440 282H469M724 224H753M724 282H753" stroke-width="4"/>
+  </g>
+  <text x="994" y="181" font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="2.4" fill="#9ba9b8">RUNWAY</text>
+  <path d="M1029 189V205" stroke="#9ba9b8" stroke-width="0.8" opacity="0.5"/>
+
+  <!-- Three stands share the same surface context. -->
+  <path d="M520 461H1090V640H520Z" fill="#0b1015" stroke="#66727f" stroke-width="1"/>
+  <path d="M520 474H1090" fill="none" stroke="#8493a5" stroke-width="0.8" opacity="0.3"/>
+  <g fill="none" stroke="#9cabbc" stroke-width="1">
+    <path d="M553 501V622H667V501M748 501V622H862V501M943 501V622H1057V501" opacity="0.5"/>
+    <path d="M610 415V604M805 415V604M1000 415V604" stroke-dasharray="7 10" opacity="0.34"/>
+    <path d="M594 607H626M789 607H821M984 607H1016" opacity="0.6"/>
+  </g>
+  <g fill="#0d141b" stroke="#657281" stroke-width="1">
+    <path d="M604 622H616V671H604Z"/>
+    <path d="M799 622H811V671H799Z"/>
+    <path d="M994 622H1006V671H994Z"/>
+    <rect x="520" y="671" width="570" height="54"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" letter-spacing="1.8" text-anchor="middle">
+    <text x="610" y="704" fill="#c3d0de">GATE A</text>
+    <text x="805" y="704" fill="#ffb39a">GATE B</text>
+    <text x="1000" y="704" fill="#c3d0de">GATE C</text>
+  </g>
+
+  <!-- One stand state is emphasized, without numerical or live-status claims. -->
+  <path d="M748 511V622H862V511" fill="#ffb39a" fill-opacity="0.025" stroke="#ffb39a" stroke-width="1.4"/>
+  <use href="#airport-aircraft" transform="translate(805 567) rotate(90) scale(0.79)" color="#ffb39a" opacity="0.85"/>
+  <use href="#airport-aircraft" transform="translate(1000 567) rotate(90) scale(0.79)" color="#aebccb" opacity="0.62"/>
+  <path d="M805 505V473H865" fill="none" stroke="#ffb39a" stroke-width="1"/>
+  <circle cx="805" cy="505" r="3" fill="#ffb39a"/>
+  <text x="877" y="479" font-family="Arial, Helvetica, sans-serif" font-size="18" fill="#ffb39a">Stand delay</text>
+
+  <!-- The route is an illustrative connection, not an optimized or operational plan. -->
+  <path d="M242 253H325Q349 253 365 277L416 357Q435 386 472 386H570Q610 386 610 426V576" fill="none" stroke="url(#airport-route-band)" stroke-width="24" stroke-linecap="round"/>
+  <path d="M242 253H325Q349 253 365 277L416 357Q435 386 472 386H570Q610 386 610 426V576" fill="none" stroke="#9acbff" stroke-width="2.1" stroke-linecap="round"/>
+  <path d="M602 564 610 576 618 564" fill="none" stroke="#9acbff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M72 253H186" fill="none" stroke="#9acbff" stroke-width="1.3" stroke-dasharray="5 8" opacity="0.7"/>
+  <use href="#airport-aircraft" transform="translate(223 253) scale(0.86)" color="#c3e1ff"/>
+  <circle cx="472" cy="386" r="5" fill="#07090c" stroke="#9acbff" stroke-width="1.4"/>
+  <circle cx="610" cy="476" r="4" fill="#07090c" stroke="#9acbff" stroke-width="1.1"/>
+
+  <!-- Sparse spatial relationships keep this an illustration rather than a dashboard. -->
+  <g fill="none" stroke="#8a9bad" stroke-width="0.8" opacity="0.32">
+    <path d="M215 505 368 564 472 386M368 564 520 622M215 505 223 303" stroke-dasharray="3 8"/>
+    <circle cx="215" cy="505" r="5"/>
+    <circle cx="368" cy="564" r="5"/>
+  </g>
+  <path d="M175 665H278L347 584" fill="none" stroke="#8e9daf" stroke-width="0.8" opacity="0.6"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="654" font-size="20" fill="#c1ccd9">Shared spatial context</text>
+    <text x="72" y="684" font-size="17" fill="#7f8e9e">Aircraft · surface · stands</text>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17">
+    <path d="M72 755H116" stroke="#9acbff" stroke-width="2"/>
+    <text x="131" y="761" fill="#a8b8c9">Aircraft route</text>
+  </g>
+</svg>

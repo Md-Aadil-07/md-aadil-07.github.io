@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="820" viewBox="0 0 1200 820" role="img" aria-labelledby="title description">
+  <title id="title">Multi-agent autonomy in shared spatial context</title>
+  <desc id="description">An illustrative top-down scene with three oriented agents, subdued environmental geometry, and translucent blue and coral bands showing possible future trajectories. It contains no live or quantitative measurements.</desc>
+  <defs>
+    <pattern id="grid" width="60" height="60" patternUnits="userSpaceOnUse">
+      <path d="M60 0H0V60" fill="none" stroke="#b8c2d0" stroke-width="0.7" opacity="0.09"/>
+    </pattern>
+    <radialGradient id="atmosphere" cx="51%" cy="47%" r="63%">
+      <stop offset="0" stop-color="#152331" stop-opacity="0.36"/>
+      <stop offset="1" stop-color="#07090c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="blue-band" x1="438" y1="486" x2="1020" y2="180" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#9acbff" stop-opacity="0.05"/>
+      <stop offset="0.65" stop-color="#9acbff" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#9acbff" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="coral-band" x1="802" y1="501" x2="210" y2="200" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffb39a" stop-opacity="0.04"/>
+      <stop offset="0.6" stop-color="#ffb39a" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ffb39a" stop-opacity="0.025"/>
+    </linearGradient>
+    <marker id="blue-arrow" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L6 4L1 7" fill="none" stroke="#9acbff" stroke-width="1.2"/>
+    </marker>
+    <marker id="coral-arrow" markerWidth="9" markerHeight="9" refX="5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1L6 4L1 7" fill="none" stroke="#ffb39a" stroke-width="1.2"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="820" fill="#07090c"/>
+  <rect x="60" y="60" width="1080" height="700" fill="url(#grid)"/>
+  <rect width="1200" height="820" fill="url(#atmosphere)"/>
+
+  <g fill="none" stroke="#bbc6d3" stroke-width="1">
+    <path d="M90 230V118H278M924 118H1110V284M1110 592V722H928M276 722H90V590" opacity="0.25"/>
+    <path d="M136 338H310V450H222V522H136Z" fill="#b7c4d3" fill-opacity="0.022" opacity="0.4"/>
+    <path d="M430 138H620V232H520V280H430Z" fill="#b7c4d3" fill-opacity="0.025" opacity="0.4"/>
+    <path d="M874 330H1044V466H926V394H874Z" fill="#b7c4d3" fill-opacity="0.022" opacity="0.4"/>
+    <path d="M460 638H690V730H460Z" fill="#b7c4d3" fill-opacity="0.025" opacity="0.4"/>
+    <path d="M148 350H298V438H210V510H148ZM442 150H608V220H508V268H442ZM886 342H1032V454H938V382H886ZM472 650H678V718H472Z" opacity="0.09"/>
+  </g>
+
+  <g fill="none" stroke="#b7c4d3" stroke-width="0.8" stroke-dasharray="3 7" opacity="0.21">
+    <path d="M310 338L438 486L802 501L874 394"/>
+    <path d="M520 280L588 515L690 638"/>
+    <path d="M438 486L588 515L802 501M520 280L802 501"/>
+  </g>
+  <g fill="#07090c" stroke="#b7c4d3" stroke-width="1" opacity="0.55">
+    <circle cx="310" cy="338" r="3"/>
+    <circle cx="520" cy="280" r="3"/>
+    <circle cx="874" cy="394" r="3"/>
+    <circle cx="690" cy="638" r="3"/>
+  </g>
+
+  <path d="M438 486C540 402 590 339 710 283C835 223 918 178 1028 145L1043 215C924 245 853 276 730 332C610 387 542 439 438 486Z" fill="url(#blue-band)"/>
+  <path d="M438 486C540 402 590 339 710 283C835 223 918 178 1028 145M438 486C542 439 610 387 730 332C853 276 924 245 1043 215" fill="none" stroke="#9acbff" stroke-width="0.8" opacity="0.27"/>
+  <path d="M802 501C711 421 640 421 520 375C386 325 313 247 203 169L170 225C286 294 373 382 504 413C642 450 728 465 802 501Z" fill="url(#coral-band)"/>
+  <path d="M802 501C711 421 640 421 520 375C386 325 313 247 203 169M802 501C728 465 642 450 504 413C373 382 286 294 170 225" fill="none" stroke="#ffb39a" stroke-width="0.8" opacity="0.25"/>
+
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M164 680C219 619 284 586 336 566C382 548 410 510 438 486" stroke="#9acbff" stroke-width="1.8" opacity="0.85"/>
+    <path d="M438 486C548 421 597 361 720 307C845 253 920 212 1034 180" stroke="#9acbff" stroke-width="1.7" stroke-dasharray="7 8" marker-end="url(#blue-arrow)"/>
+    <path d="M599 362C720 328 857 320 1007 280" stroke="#9acbff" stroke-width="1" stroke-dasharray="2 7" opacity="0.4"/>
+    <path d="M1042 656C980 627 928 606 881 563C852 536 826 518 802 501" stroke="#ffb39a" stroke-width="1.8" opacity="0.85"/>
+    <path d="M802 501C721 444 638 435 512 395C383 353 299 270 187 197" stroke="#ffb39a" stroke-width="1.7" stroke-dasharray="7 8" marker-end="url(#coral-arrow)"/>
+    <path d="M512 395C402 368 314 353 228 306" stroke="#ffb39a" stroke-width="1" stroke-dasharray="2 7" opacity="0.4"/>
+    <path d="M393 715C420 645 469 591 531 552C554 537 572 525 588 515" stroke="#b9c5d4" stroke-width="1.2" opacity="0.52"/>
+    <path d="M588 515C639 481 675 427 694 357C712 292 724 236 759 163" stroke="#b9c5d4" stroke-width="1.1" stroke-dasharray="3 8" opacity="0.52"/>
+  </g>
+
+  <g fill="none" stroke-width="0.8">
+    <circle cx="438" cy="486" r="40" stroke="#9acbff" opacity="0.18"/>
+    <circle cx="438" cy="486" r="56" stroke="#9acbff" stroke-dasharray="2 9" opacity="0.2"/>
+    <circle cx="802" cy="501" r="37" stroke="#ffb39a" opacity="0.18"/>
+    <circle cx="588" cy="515" r="28" stroke="#bbc6d3" opacity="0.16"/>
+  </g>
+  <g transform="translate(438 486) rotate(-36)">
+    <path d="M23 0L-15 -13L-8 0L-15 13Z" fill="#101f2d" stroke="#9acbff" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M-8 0H10" fill="none" stroke="#9acbff" stroke-width="1" opacity="0.7"/>
+  </g>
+  <g transform="translate(802 501) rotate(-146)">
+    <rect x="-22" y="-11" width="44" height="22" rx="7" fill="#291e1b" stroke="#ffb39a" stroke-width="1.7"/>
+    <path d="M11 -7V7M-15 -7V7" fill="none" stroke="#ffb39a" stroke-width="1" opacity="0.7"/>
+  </g>
+  <g transform="translate(588 515) rotate(-42)">
+    <path d="M17 0L-2 -12L-16 0L-2 12Z" fill="#151b22" stroke="#c0ccd9" stroke-width="1.4"/>
+    <circle cx="-2" cy="0" r="3" fill="#c0ccd9"/>
+  </g>
+
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2" fill="#c1cbd8">
+    <text x="94" y="88" opacity="0.85">SHARED SPATIAL CONTEXT</text>
+    <text x="864" y="88" fill="#9acbff" opacity="0.82">PREDICTED PATHS</text>
+  </g>
+  <g fill="none" stroke-width="1" opacity="0.5">
+    <path d="M286 620H347L397 536" stroke="#9acbff"/>
+    <path d="M872 569H917L942 598" stroke="#ffb39a"/>
+    <path d="M969 102V127L1018 151" stroke="#9acbff"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="15" fill="#b5c0ce">
+    <text x="226" y="625">Agent</text>
+    <text x="879" y="558">Agent</text>
+    <text x="484" y="689" fill="#aeb9c7" opacity="0.65">Environment</text>
+  </g>
+  <g stroke="#bbc6d3" stroke-width="0.8" opacity="0.33">
+    <path d="M88 86H100M94 80V92M1104 716H1116M1110 710V722"/>
+  </g>
+</svg>

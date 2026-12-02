@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2048" height="1235" viewBox="0 0 2048 1235" fill="none">
+  <title>Illustrative LAX terminal and aircraft bounding boxes</title>
+  <desc>Manually placed annotations for the USDA and USGS National Map aerial image of Los Angeles International Airport. These annotations are illustrative, not measured model outputs.</desc>
+  <defs>
+    <g id="terminal-box">
+      <rect x="535" y="153" width="356" height="830" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g id="aircraft-boxes">
+      <rect x="658" y="153" width="116" height="79" vector-effect="non-scaling-stroke"/>
+      <rect x="558" y="513" width="88" height="69" vector-effect="non-scaling-stroke"/>
+      <rect x="478" y="675" width="90" height="94" vector-effect="non-scaling-stroke"/>
+      <rect x="582" y="705" width="98" height="76" vector-effect="non-scaling-stroke"/>
+      <rect x="601" y="806" width="99" height="62" vector-effect="non-scaling-stroke"/>
+      <rect x="598" y="902" width="102" height="69" vector-effect="non-scaling-stroke"/>
+      <rect x="1206" y="1044" width="80" height="64" vector-effect="non-scaling-stroke"/>
+    </g>
+  </defs>
+  <g stroke="#000000" stroke-opacity=".7" stroke-width="3.8"><use href="#terminal-box"/><use href="#aircraft-boxes"/></g>
+  <use href="#terminal-box" stroke="#9acbff" stroke-width="1.6"/>
+  <use href="#aircraft-boxes" stroke="#bcf46b" stroke-width="1.6"/>
+</svg>
