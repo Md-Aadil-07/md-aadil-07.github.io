@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Mohamed Aadil is an applied AI and autonomous systems engineer based in Helsinki, working across onboard visual intelligence, aerospace and embedded systems.">
+  <meta property="og:title" content="Mohamed Aadil — Applied AI & Autonomous Systems">
+  <meta property="og:description" content="Intelligence for a world in motion. Selected work in visual AI, autonomous systems and aerospace engineering.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://md-aadil-07.github.io/">
+  <meta property="og:image" content="https://md-aadil-07.github.io/assets/earth-orbit.jpg">
+  <link rel="canonical" href="https://md-aadil-07.github.io/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="app.js"></script>
+  <title>Mohamed Aadil — Applied AI & Autonomous Systems</title>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="nav-wrap">
+    <a class="wordmark" href="#main" aria-label="Mohamed Aadil home">aadil<span>.</span></a>
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span></span><span></span></button>
+    <nav id="main-nav" aria-label="Main navigation">
+      <a href="#work">Selected work</a><a href="#research">Research</a><a href="#experience">Experience</a><a href="#about">About</a><a class="nav-contact" href="#contact">Get in touch</a>
+    </nav>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true"><img src="assets/earth-orbit.jpg" alt="" width="1920" height="1280" fetchpriority="high"></div>
+    <div class="hero-scrim"></div>
+    <div class="hero-content page-width">
+      <div class="hero-topline"><p class="eyebrow">Mohamed Aadil</p><p class="hero-location">Helsinki, Finland</p></div>
+      <p class="hero-role">Applied AI & Autonomous Systems Engineer</p>
+      <h1 id="hero-title">Intelligence for<br>a world <span>in motion.</span></h1>
+      <p class="hero-intro">I design and evaluate AI systems for satellite imagery, autonomous platforms and aviation. My work connects perception and reasoning with the constraints of real hardware.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#work">Explore my work</a><a class="text-link" href="assets/Mohamed_Aadil_J_CV.pdf" download>Download CV <span class="link-note">PDF</span></a></div>
+    </div>
+    <div class="hero-bottom page-width"><span>Currently building onboard intelligence at ReOrbit</span><span>Space / Air / Autonomy</span></div>
+  </section>
+
+  <div class="experience-strip page-width" aria-label="Professional experience across organizations"><p>Engineering experience across</p><div><span>ReOrbit</span><span>Boeing</span><span>Caterpillar</span></div></div>
+
+  <section class="work-section section page-width" id="work" aria-labelledby="work-title">
+    <div class="section-heading"><div><p class="eyebrow">Selected work</p><h2 id="work-title">From perception<br>to useful decisions.</h2></div><p>Three connected threads: understanding the scene, building shared context, and choosing what happens next.</p></div>
+
+    <article class="project project-featured" id="eagle-project" aria-labelledby="eagle-title">
+      <div class="project-top"><p class="eyebrow project-category">Onboard AI / Professional work</p><span class="project-organization">ReOrbit</span></div>
+      <div class="project-body">
+        <div class="project-copy"><h3 id="eagle-title">Visual intelligence.<br>Closer to the sensor.</h3><p>Resource-aware image analysis for onboard computing. I work on systems that turn satellite imagery into compact observations and structured results for the ground.</p><ul class="tag-list" aria-label="Project focus"><li>Multimodal AI</li><li>Model evaluation</li><li>Edge inference</li></ul><p class="contribution"><span>My contribution</span>Full-stack AI engineering: architecture, system design, implementation, model integration, benchmarking and evaluation.</p></div>
+        <figure class="project-visual eagle-visual"><div class="airport-image-frame"><img class="airport-source" src="assets/lax-airport-aerial.jpg" alt="Aerial image of Los Angeles International Airport, with illustrative bounding boxes around the terminal and seven visible aircraft" width="2048" height="1235" loading="lazy"><img class="airport-annotations" src="assets/lax-airport-annotations.svg" alt="" aria-hidden="true" width="2048" height="1235" loading="lazy"><span class="airport-label terminal-label" aria-hidden="true">Terminal</span><span class="airport-label aircraft-label" aria-hidden="true">Aircraft</span></div><figcaption>Los Angeles International Airport (LAX) · Aerial imagery<span class="image-credit"><a href="https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer" target="_blank" rel="noopener noreferrer">USDA / USGS The National Map</a> · Illustrative annotations</span></figcaption></figure>
+      </div>
+      <details class="case-study"><summary><span>Explore the approach</span><span class="disclosure-icon" aria-hidden="true"></span></summary><div class="case-content"><div><h4>The problem</h4><p>Onboard image analysis has to work within memory, power and compute limits. Useful information needs to be selected before it reaches the ground.</p></div><div><h4>My approach</h4><p>Design and implement the preprocessing, task-routing and inference pipelines, integrate perception and reasoning models, and benchmark accuracy, latency and resource use.</p></div><div><h4>Technical focus</h4><p>Cloud masking, alignment and tiling; task-conditioned inference; visual representations for retrieval; and compact structured outputs.</p></div></div></details>
+    </article>
+
+    <div class="project-grid">
+      <article class="project project-secondary" id="samaa-project" aria-labelledby="samaa-title">
+        <figure class="project-visual diagram-visual"><img src="assets/airport-world-model.svg" alt="Illustration of an airport world model connecting a runway, taxiways, aircraft and gates" width="1200" height="820" loading="lazy"><figcaption>Airport world model · Concept illustration</figcaption></figure>
+        <div class="secondary-project-copy"><p class="eyebrow project-category">Aviation intelligence / Independent project</p><h3 id="samaa-title">Samaa AI</h3><p>A shared world model for airport and airspace operations, connecting aircraft movements, gate activity and operational context for coordinated decisions.</p><ul class="tag-list" aria-label="Project focus"><li>World models</li><li>AI orchestration</li><li>Spatial reasoning</li></ul></div>
+        <details class="case-study"><summary><span>Explore the project</span><span class="disclosure-icon" aria-hidden="true"></span></summary><div class="case-content"><div><h4>What I’m building</h4><p>An airport intelligence project that brings available sensor and operational data into a shared spatial picture.</p></div><div><h4>My contribution</h4><p>System architecture, operational scenarios, agent workflows and the relationship between observations, predictions and recovery options.</p></div><div><h4>Human decisions</h4><p>The gate-recovery scenario connects a VLM’s observations to an AI orchestrator’s alternate gate recommendations, with team review before action.</p></div></div></details>
+      </article>
+      <article class="project project-secondary" id="autonomy-project" aria-labelledby="autonomy-title">
+        <figure class="project-visual diagram-visual"><img src="assets/autonomy-trajectories.svg" alt="Illustration of multiple autonomous agents, their possible paths and shared spatial context" width="1200" height="820" loading="lazy"><figcaption>Multi-agent planning · Concept illustration</figcaption></figure>
+        <div class="secondary-project-copy"><p class="eyebrow project-category">Autonomy / Independent development</p><h3 id="autonomy-title">A world shared by agents.</h3><p>Exploring how simulation, trajectory prediction and behavior planning can work together across vehicles, drones and aircraft.</p><ul class="tag-list" aria-label="Project focus"><li>ROS2</li><li>Behavior planning</li><li>Simulation</li></ul></div>
+        <details class="case-study"><summary><span>Explore the project</span><span class="disclosure-icon" aria-hidden="true"></span></summary><div class="case-content"><div><h4>The question</h4><p>How can multiple autonomous agents build useful shared context and make decisions as their environment changes?</p></div><div><h4>Development focus</h4><p>World modeling, trajectory prediction, behavior trees, motion planning and AI-assisted reasoning, brought together through scenario simulation.</p></div><div><h4>Engineering perspective</h4><p>Connect planning and control with evaluation, drawing on experience in flight-management, contingency management and embedded validation.</p></div></div></details>
+      </article>
+    </div>
+    <div class="github-band"><div><p class="eyebrow">More to explore</p><p>Projects, experiments and engineering work.</p></div><a class="button" href="https://github.com/Md-Aadil-07" target="_blank" rel="noopener noreferrer">View GitHub <span class="link-note">Md-Aadil-07</span></a></div>
+  </section>
+
+  <section class="research-section section page-width" id="research" aria-labelledby="research-title">
+    <div class="section-heading"><div><p class="eyebrow">Research & contributions</p><h2 id="research-title">Research in AI<br>and aerospace.</h2></div><p>Lead author of internal Boeing research papers, with work published in the Boeing Technical Journal and presented at the Boeing Technical Excellence Conference.</p></div>
+    <div class="research-list">
+      <article class="research-item" aria-labelledby="federated-paper-title"><div class="research-meta"><p class="research-status">Internal publication</p><p>Boeing Technical Journal</p></div><div class="research-copy"><h3 id="federated-paper-title">Federated Learning for Fleet-Wide Anomaly Detection in Aerospace Systems</h3><p>Research on federated learning for anomaly detection across aerospace fleets.</p></div></article>
+      <article class="research-item" aria-labelledby="visual-paper-title"><div class="research-meta"><p class="research-status">Internal presentation</p><p>Boeing Technical Excellence Conference</p></div><div class="research-copy"><h3 id="visual-paper-title">Visual Data Reduction for Remote Piloting</h3><p>Camera-based navigation research focused on visual data reduction for remote piloting.</p></div></article>
+      <article class="research-item" aria-labelledby="energy-paper-title"><div class="research-meta"><p class="research-status">Internal presentation</p><p>Boeing Technical Excellence Conference</p></div><div class="research-copy"><h3 id="energy-paper-title">A Federated Airspace Energy Model for Real-Time, Energy-Aware Trajectory Optimization</h3><p>Research into energy-aware trajectory optimization using a federated airspace energy model.</p></div></article>
+    </div>
+    <div class="contribution-grid" aria-label="Engineering contributions and recognition">
+      <article><p class="eyebrow">Engineering tool</p><h3>LLM-based MATLAB copilot</h3><p>Developed a MATLAB copilot powered by a large language model.</p></article>
+      <article><p class="eyebrow">Invention</p><h3>Patent work in progress</h3><p>Named inventor on a Boeing patent in progress.</p></article>
+      <article><p class="eyebrow">Recognition</p><h3>Innovation Friday</h3><p>Runner-up in Caterpillar’s Innovation Friday R&D Challenge.</p></article>
+    </div>
+  </section>
+
+  <section class="experience-section section page-width" id="experience" aria-labelledby="experience-title">
+    <div class="section-heading"><div><p class="eyebrow">Experience</p><h2 id="experience-title">Built on an<br>engineering foundation.</h2></div><p>Approximately six years across embedded systems, flight software, autonomy and applied AI.</p></div>
+    <div class="timeline">
+      <article class="experience-row"><p class="experience-dates"><time datetime="2026-07">Jul 2026</time> — Present</p><div class="experience-role"><h3>ReOrbit</h3><p>Visual Intelligence AI Engineer</p><span>Helsinki, Finland</span></div><div class="experience-description"><p>Designing and evaluating onboard visual-intelligence pipelines for satellite imagery, with a focus on model selection, preprocessing, task routing and compute constraints.</p><ul class="inline-skills"><li>Onboard inference</li><li>Model evaluation</li><li>Vertex AI</li></ul></div></article>
+      <article class="experience-row"><p class="experience-dates"><time datetime="2023-04">Apr 2023</time> — <time datetime="2026-07">Jul 2026</time></p><div class="experience-role"><h3>Boeing</h3><p>Systems & Software Engineer</p><span>Flight management & autonomy</span></div><div class="experience-description"><p>Developed navigation-control software and validated trajectory-projection logic for flight management. For Wisk eVTOL autonomy, authored requirements and developed contingency-management, detect-and-avoid and behavior-tree logic.</p><ul class="inline-skills"><li>MATLAB / Simulink</li><li>Requirements traceability</li><li>MIL / SIL / PIL / HIL</li></ul></div></article>
+      <article class="experience-row"><p class="experience-dates"><time datetime="2021-09">Sep 2021</time> — <time datetime="2023-03">Mar 2023</time></p><div class="experience-role"><h3>Caterpillar India</h3><p>Associate Engineer</p><span>Development & validation</span></div><div class="experience-description"><p>Developed and validated engine-control software for mining equipment, automated validation workflows, and supported ECU integration and HIL regression testing.</p><ul class="inline-skills"><li>Embedded controls</li><li>Test automation</li><li>ECU integration</li></ul></div></article>
+      <article class="experience-row"><p class="experience-dates"><time datetime="2020-12">Dec 2020</time> — <time datetime="2021-08">Aug 2021</time></p><div class="experience-role"><h3>Caterpillar India</h3><p>Electronics Engineering Intern</p><span>India Engineering Solutions</span></div><div class="experience-description"><p>Tested engine-control logic on real-time HIL benches and investigated sensor-related software and hardware issues.</p></div></article>
+    </div>
+  </section>
+
+  <section class="about-section section page-width" id="about" aria-labelledby="about-title">
+    <div class="about-intro"><div><p class="eyebrow">About me</p><h2 id="about-title">A systems mindset.<br>A curiosity for intelligence.</h2></div><div class="about-person"><img src="assets/portrait.jpg" alt="Mohamed Aadil" width="160" height="190" loading="lazy"><div><h3>Mohamed Aadil</h3><p>Engineer · Helsinki, Finland</p></div></div></div>
+    <div class="about-copy"><p>I’m interested in what happens when AI leaves the lab and meets a physical system: limited resources, changing environments, and decisions that need to be understood.</p><p>My path has taken me from embedded control and validation to flight-management and autonomy systems, and now to visual intelligence for satellite imagery. I bring that systems perspective to model evaluation, agent workflows and the design of practical AI applications.</p><p class="research-interests"><span>Current interests</span>Resource-aware visual intelligence · Spatial reasoning · Multi-agent autonomy</p></div>
+    <div class="expertise-grid"><div><h3>Perception & AI</h3><p>Multimodal pipelines, model evaluation, visual representations and task-conditioned inference.</p><span>Python · PyTorch · Vertex AI</span></div><div><h3>Autonomy & systems</h3><p>World modeling, behavior planning, navigation, requirements and model-based development.</p><span>ROS2 · MATLAB / Simulink · Cameo</span></div><div><h3>Hardware & validation</h3><p>Embedded computing, resource tradeoffs, requirements traceability and system verification.</p><span>C / C++ · Jetson Orin · Linux · HIL</span></div></div>
+    <div class="education"><p class="eyebrow">Education</p><div><article><p class="education-year">2021</p><h3>Master of Engineering</h3><p>Embedded System Technologies<br>Anna University, India</p><span class="recognition">Gold Medalist</span></article><article><p class="education-year">2019</p><h3>Bachelor of Engineering</h3><p>Electrical and Electronics<br>Anna University, India</p></article></div></div>
+  </section>
+
+  <section class="contact-section section page-width" id="contact" aria-labelledby="contact-title">
+    <p class="eyebrow">Let’s connect</p><h2 id="contact-title">The next interesting <br>problem starts with <br><span>a conversation.</span></h2>
+    <div class="contact-bottom"><p>Interested in applied AI, autonomy and onboard intelligence opportunities, research and collaboration.</p><div class="contact-actions"><a class="button button-primary" href="mailto:md.aadil.ist@gmail.com?subject=Let%27s%20connect">Email me</a><button class="button button-subtle" id="copy-email" type="button" data-email="md.aadil.ist@gmail.com" hidden>Copy email</button></div></div>
+    <div class="contact-address-row"><a class="email-address" href="mailto:md.aadil.ist@gmail.com">md.aadil.ist@gmail.com</a><span id="copy-status" role="status" aria-live="polite"></span></div>
+  </section>
+</main>
+<footer class="site-footer page-width"><div><a class="wordmark" href="#main" aria-label="Back to top">aadil<span>.</span></a><p>Applied AI. Autonomous systems. Real-world engineering.</p></div><div class="footer-links"><a href="https://github.com/Md-Aadil-07" target="_blank" rel="noopener noreferrer">GitHub</a><a href="assets/Mohamed_Aadil_J_CV.pdf" download>Download CV</a><button type="button" data-open="credits-dialog">Media credits</button></div><p class="copyright">© 2026 Mohamed Aadil</p></footer>
+<dialog id="credits-dialog" aria-labelledby="credits-title"><button class="dialog-close" type="button" aria-label="Close media credits">Close</button><p class="eyebrow">Media credits</p><h2 id="credits-title">Imagery & illustrations.</h2><p>Airport image: Los Angeles International Airport (LAX). Aerial orthoimagery from USDA / USGS The National Map, shown with illustrative terminal and aircraft bounding-box annotations. The source imagery is in the public domain.</p><p>Map services and data available from U.S. Geological Survey, National Geospatial Program.</p><p><a href="https://basemap.nationalmap.gov/arcgis/rest/services/USGSImageryOnly/MapServer" target="_blank" rel="noopener noreferrer">USGS imagery source</a> · <a href="https://www.usgs.gov/faqs/what-are-terms-uselicensing-map-services-and-data-national-map" target="_blank" rel="noopener noreferrer">Public-domain terms</a></p><p>Hero Earth photograph courtesy of the Earth Science and Remote Sensing Unit, NASA Johnson Space Center. ISS064-E-002894, 1 November 2020.</p><p><a href="https://www.nasa.gov/image-article/suns-glint-beaming-off-gulf-of-california/" target="_blank" rel="noopener noreferrer">Original NASA photograph</a> · <a href="https://www.nasa.gov/nasa-brand-center/images-and-media/" target="_blank" rel="noopener noreferrer">NASA media guidance</a></p><p>The airport world-model and multi-agent planning diagrams are original concept illustrations. The portrait is from the supplied résumé.</p></dialog>
+</body>
+</html>
