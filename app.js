@@ -21,6 +21,80 @@
   });
   matchMedia('(min-width: 801px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
 
+  const heroVideo = document.getElementById('hero-video');
+  const videoToggle = document.getElementById('hero-video-toggle');
+  if (heroVideo && videoToggle) {
+    const media = heroVideo.closest('.hero-media');
+    const motionPreference = matchMedia('(prefers-reduced-motion: reduce)');
+    let sourcesLoaded = false;
+    let playbackAllowed = !motionPreference.matches;
+    let userPaused = false;
+
+    function updateVideoControl() {
+      const playing = !heroVideo.paused && !heroVideo.ended;
+      videoToggle.dataset.playing = String(playing);
+      videoToggle.querySelector('span').textContent = playing ? 'Pause video' : 'Play video';
+      videoToggle.setAttribute('aria-label', `${playing ? 'Pause' : 'Play'} background satellite animation`);
+    }
+
+    function useHeroPoster() {
+      playbackAllowed = false;
+      heroVideo.pause();
+      media.classList.remove('has-video-frame');
+      videoToggle.hidden = true;
+    }
+
+    async function playHeroVideo() {
+      playbackAllowed = true;
+      userPaused = false;
+      heroVideo.muted = true;
+      if (!sourcesLoaded) {
+        heroVideo.querySelectorAll('source[data-src]').forEach(source => { source.src = source.dataset.src; });
+        sourcesLoaded = true;
+        heroVideo.load();
+      }
+      try {
+        await heroVideo.play();
+      } catch (error) {
+        // Keep the poster and manual play control when autoplay is unavailable.
+        if (heroVideo.error || error.name === 'NotSupportedError') useHeroPoster();
+        else updateVideoControl();
+      }
+    }
+
+    videoToggle.hidden = false;
+    heroVideo.addEventListener('playing', () => {
+      if (!playbackAllowed) {
+        heroVideo.pause();
+        return;
+      }
+      media.classList.add('has-video-frame');
+      updateVideoControl();
+    });
+    heroVideo.addEventListener('pause', updateVideoControl);
+    heroVideo.addEventListener('error', useHeroPoster);
+    heroVideo.querySelectorAll('source').forEach(source => source.addEventListener('error', useHeroPoster));
+    videoToggle.addEventListener('click', () => {
+      if (heroVideo.paused) {
+        playHeroVideo();
+      } else {
+        playbackAllowed = false;
+        userPaused = true;
+        heroVideo.pause();
+      }
+    });
+    motionPreference.addEventListener('change', event => {
+      if (event.matches) {
+        playbackAllowed = false;
+        heroVideo.pause();
+        media.classList.remove('has-video-frame');
+      } else if (!userPaused) {
+        playHeroVideo();
+      }
+    });
+    if (playbackAllowed) playHeroVideo();
+  }
+
   const copy = document.getElementById('copy-email');
   const status = document.getElementById('copy-status');
   let reset;

@@ -55,8 +55,10 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex="0"]:foc
 
 .hero { position: relative; isolation: isolate; height: 95svh; min-height: 780px; max-height: 850px; overflow: hidden; background: #000; }
 .hero-media { position: absolute; inset: 0; z-index: -3; background: #000; }
-.hero-media img { width: 100%; height: 100%; object-fit: cover; object-position: 63% 45%; }
-.hero-scrim { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, #000d 0%, #0009 50%, #0002 100%), linear-gradient(0deg, #000 0%, #0008 23%, #0002 65%, #0008 100%); }
+.hero-media img, .hero-media video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 63% center; }
+.hero-media video { opacity: 0; }
+.hero-media.has-video-frame video { opacity: 1; }
+.hero-scrim { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, #000e 0%, #000b 42%, #0003 100%), linear-gradient(0deg, #000 0%, #0008 23%, #0002 65%, #0009 100%); }
 .hero-content { position: relative; height: 100%; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 132px; padding-bottom: 100px; }
 .hero-topline { width: 100%; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-bottom: 25px; }
 .hero-topline .eyebrow { color: #dce5ee; }
@@ -68,8 +70,12 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex="0"]:foc
 .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 18px 30px; margin-top: 28px; }
 .hero-actions .text-link { color: var(--text); }
 .hero-actions .text-link:hover { color: var(--accent); }
-.hero-bottom { position: absolute; inset: auto 0 26px; display: flex; justify-content: space-between; gap: 24px; color: var(--muted); font-size: 13px; line-height: 1.45; }
-.hero-bottom > span:last-child { text-align: right; white-space: nowrap; }
+.hero-bottom { position: absolute; inset: auto 0 26px; display: flex; justify-content: space-between; align-items: center; gap: 24px; color: var(--muted); font-size: 13px; line-height: 1.45; }
+.hero-media-meta { display: flex; align-items: center; justify-content: flex-end; gap: 20px; white-space: nowrap; }
+.hero-video-toggle { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 44px; padding: 9px 12px; border: 1px solid var(--control-line); background: #000b; color: #dce5ee; font-size: 14px; line-height: 1.4; }
+.hero-video-toggle:hover { border-color: var(--accent); color: var(--accent); }
+.hero-video-toggle svg { width: 14px; height: 14px; flex: none; }
+.hero-video-toggle[data-playing="true"] .play-icon, .hero-video-toggle[data-playing="false"] .pause-icon { display: none; }
 .experience-strip { display: flex; align-items: center; justify-content: space-between; gap: 28px; padding-block: 28px; border-bottom: 1px solid var(--line); }
 .experience-strip > p { color: var(--muted); font-size: 14px; }
 .experience-strip > div { display: flex; flex-wrap: wrap; align-items: center; gap: 25px 52px; font-size: 24px; line-height: 1.2; letter-spacing: -.025em; }
@@ -93,8 +99,8 @@ button:focus-visible, a:focus-visible, summary:focus-visible, [tabindex="0"]:foc
 .airport-source { display: block; width: 100%; height: auto; }
 .airport-annotations { position: absolute; inset: 0; display: block; width: 100%; height: 100%; pointer-events: none; }
 .airport-label { position: absolute; padding: 3px 6px; border: 1px solid currentColor; background: #000e; font-size: 14px; line-height: 1.15; white-space: nowrap; transform: translateY(calc(-100% - 3px)); pointer-events: none; }
-.terminal-label { left: 26.123047%; top: 12.388664%; color: var(--accent); transform: translate(calc(-100% - 5px), 0); }
-.aircraft-label { left: 58.886719%; top: 84.534413%; color: #bcf46b; }
+.terminal-label { left: 41.2916667%; top: 40.2173913%; color: var(--accent); transform: translate(calc(-100% - 5px), 0); }
+.aircraft-label { left: 62%; top: 16.576087%; color: #bcf46b; }
 .image-credit { display: block; margin-top: 5px; }
 .image-credit a { text-underline-offset: 3px; }
 .case-study { margin-top: 26px; border-top: 1px solid var(--line); }
@@ -314,8 +320,8 @@ dialog a { color: var(--text); }
   .site-header nav { top: 76px; }
   .hero { min-height: 760px; }
   .hero-content { min-height: 760px; padding-top: 126px; padding-bottom: 132px; }
-  .hero-media img { object-position: 65% center; }
-  .hero-scrim { background: linear-gradient(90deg, #000b, #0007), linear-gradient(0deg, #000 0%, #0005 36%, #0003 75%, #0008 100%); }
+  .hero-media img, .hero-media video { object-position: 65% center; }
+  .hero-scrim { background: linear-gradient(90deg, #000d, #0008), linear-gradient(0deg, #000 0%, #0006 36%, #0003 75%, #0009 100%); }
   .hero-topline { align-items: flex-start; gap: 8px 18px; margin-bottom: 23px; }
   .hero-location { font-size: 14px; }
   .hero-role { font-size: 15px; line-height: 1.6; margin-bottom: 18px; }
@@ -323,9 +329,9 @@ dialog a { color: var(--text); }
   .hero-intro { font-size: 17px; line-height: 1.65; margin-top: 24px; }
   .hero-actions { gap: 13px 22px; margin-top: 25px; }
   .hero-actions .button { padding-inline: 18px; }
-  .hero-bottom { bottom: 22px; flex-direction: column; gap: 8px; font-size: 12px; }
+  .hero-bottom { bottom: 22px; flex-direction: column; align-items: flex-start; gap: 8px; font-size: 12px; }
   .hero-bottom > span:first-child { max-width: 100%; }
-  .hero-bottom > span:last-child { text-align: left; }
+  .hero-media-meta { width: 100%; justify-content: space-between; gap: 12px; }
   .experience-strip { padding-block: 25px; flex-direction: column; gap: 18px; }
   .experience-strip > p { max-width: 100%; }
   .experience-strip > div { justify-content: flex-start; gap: 18px 30px; font-size: 23px; }

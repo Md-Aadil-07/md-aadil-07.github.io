@@ -1,9 +1,10 @@
 # Mohamed Aadil — GitHub Pages portfolio
 
 This package contains the complete static portfolio, ready for GitHub Pages.
-It includes the latest full-stack contribution wording, LAX aerial imagery and
-illustrative annotations, research and papers, Caterpillar experience, contact
-email, portrait, and the original CV download.
+It includes a moving-satellite hero video, the latest full-stack contribution
+wording, Paris Charles de Gaulle Terminal 1 aerial imagery and illustrative
+annotations, research and papers, Caterpillar experience, contact email,
+portrait, and the original CV download.
 
 ## Free hosting
 
@@ -51,13 +52,15 @@ comment is sufficient; its presence tells Pages to serve the plain static files.
 
 - `index.html` — page content and metadata.
 - `styles.css` — the black visual design and responsive layouts.
-- `app.js` — navigation, email copying, and media credits.
-- `assets/` — images, illustrations, icon, and CV.
+- `app.js` — navigation, video playback controls, email copying, and media credits.
+- `assets/` — satellite video and poster, airport imagery, illustrations, icon, and CV.
 - `.nojekyll` — plain static hosting marker.
 - `README.md` — this guide.
 
 No package installation, build command, paid server, API key, or environment
 variable is required. The contact button opens the visitor's email application.
+The hero video is silent, plays inline, and includes a pause control. Visitors
+who request reduced motion see its poster by default.
 
 ## Changes made for the public export
 
