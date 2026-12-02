@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="1840" viewBox="0 0 2400 1840" fill="none">
+  <title>Illustrative Charles de Gaulle Terminal 1 and aircraft bounding boxes</title>
+  <desc>Manually placed rectangles identify the circular central Terminal 1 building and six visible aircraft in the IGN BD ORTHO aerial image. These annotations are illustrative, not actual model outputs.</desc>
+  <defs>
+    <g id="terminal-box">
+      <rect x="991" y="740" width="417" height="407" vector-effect="non-scaling-stroke"/>
+    </g>
+    <g id="aircraft-boxes">
+      <rect id="aircraft-01" x="1488" y="305" width="143" height="155" vector-effect="non-scaling-stroke"/>
+      <rect id="aircraft-02" x="1950" y="768" width="148" height="158" vector-effect="non-scaling-stroke"/>
+      <rect id="aircraft-03" x="1750" y="890" width="174" height="140" vector-effect="non-scaling-stroke"/>
+      <rect id="aircraft-04" x="802" y="1243" width="153" height="183" vector-effect="non-scaling-stroke"/>
+      <rect id="aircraft-05" x="1781" y="1355" width="151" height="132" vector-effect="non-scaling-stroke"/>
+      <rect id="aircraft-06" x="1822" y="1535" width="149" height="170" vector-effect="non-scaling-stroke"/>
+    </g>
+  </defs>
+  <g stroke="#000000" stroke-opacity=".7" stroke-width="3.8"><use href="#terminal-box"/><use href="#aircraft-boxes"/></g>
+  <use href="#terminal-box" stroke="#9acbff" stroke-width="1.6"/>
+  <use href="#aircraft-boxes" stroke="#bcf46b" stroke-width="1.6"/>
+</svg>
